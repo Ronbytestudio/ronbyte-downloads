@@ -22,4 +22,14 @@ Small Windows companion for the RonMode News app (https://ronmodenews.com/compan
 - SHA-256: `0D4D1DC0CE75B2BE1852824180C31B5DF4285CBF27AF5B857D0E763BBBAB2B01`
 - Download: https://github.com/Ronbytestudio/ronbyte-downloads/releases/download/companion-v1.1.89/RonModeCompanionSetup.exe
 
+## Ronminder (Android)
+
+Reminders for client work: share a client message in, pick a time, and it keeps reminding you until it is done. Web app: https://app.ronminder.com
+
+- Release tag: `ronminder-v0.4.110`
+- File: `ronminder-0.4.110.apk` (signed with the Ronminder release key, cert SHA-256 `0A:69:AC:50:55:D9:43:AF:8E:94:BF:6F:CC:68:80:21:35:A2:38:C3:CE:5D:6A:F4:39:92:D6:D9:1D:C0:26:C7`)
+- SHA-256: `4E869BF5281E067D6BAA8CDFD021DCB575F07BCBA203B00D65A87A377729A3AD`
+- Download: https://github.com/Ronbytestudio/ronbyte-downloads/releases/download/ronminder-v0.4.110/ronminder-0.4.110.apk
+- The app checks `ronminder/version.json` in this repo for updates.
+
 More at https://ronmodenews.com
