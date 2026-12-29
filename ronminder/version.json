@@ -1,7 +1,7 @@
 {
-  "versionCode": 110,
-  "versionName": "0.4.110",
-  "notes": "Updates now come from GitHub releases. Signed with the Ronminder release key (cert SHA-256 0A:69:AC:50...26:C7). VirusTotal 0/67.",
-  "url": "https://github.com/Ronbytestudio/ronbyte-downloads/releases/download/ronminder-v0.4.110/ronminder-0.4.110.apk",
-  "sha256": "4e869bf5281e067d6baa8cdfd021dcb575f07bcba203b00d65a87a377729a3ad"
+  "versionCode": 111,
+  "versionName": "0.4.111",
+  "notes": "Clearer screens with large text and long names, invoice fixes, email and password sign-in, security fixes. Everything is free to use right now.",
+  "url": "https://github.com/Ronbytestudio/ronbyte-downloads/releases/download/ronminder-v0.4.111/ronminder-0.4.111.apk",
+  "sha256": "440a4dad386e1d43fde3c6263fd7a08bc2e5b870ca730cb5665c5da797344ad0"
 }
