@@ -1,7 +1,7 @@
 {
-  "versionCode": 111,
-  "versionName": "0.4.111",
-  "notes": "Clearer screens with large text and long names, invoice fixes, email and password sign-in, security fixes. Everything is free to use right now.",
-  "url": "https://github.com/Ronbytestudio/ronbyte-downloads/releases/download/ronminder-v0.4.111/ronminder-0.4.111.apk",
-  "sha256": "440a4dad386e1d43fde3c6263fd7a08bc2e5b870ca730cb5665c5da797344ad0"
+  "versionCode": 114,
+  "versionName": "0.4.114",
+  "notes": "Seven text sizes, from Smallest to Biggest, plus Auto that fits text and buttons to your phone.",
+  "url": "https://github.com/Ronbytestudio/ronbyte-downloads/releases/download/ronminder-v0.4.114/ronminder-0.4.114.apk",
+  "sha256": "9a5d65a7cffea99fbe98a20b24d63faf2bf2c14ea7f5b00005afa258cb642a3e"
 }
