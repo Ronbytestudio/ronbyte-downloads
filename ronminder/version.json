@@ -1,7 +1,7 @@
 {
-  "versionCode": 114,
-  "versionName": "0.4.114",
-  "notes": "Seven text sizes, from Smallest to Biggest, plus Auto that fits text and buttons to your phone.",
-  "url": "https://github.com/Ronbytestudio/ronbyte-downloads/releases/download/ronminder-v0.4.114/ronminder-0.4.114.apk",
-  "sha256": "9a5d65a7cffea99fbe98a20b24d63faf2bf2c14ea7f5b00005afa258cb642a3e"
+  "versionCode": 115,
+  "versionName": "0.4.115",
+  "notes": "New theme colors, login button and account picture",
+  "url": "https://github.com/Ronbytestudio/ronbyte-downloads/releases/download/ronminder-v0.4.115/ronminder-0.4.115.apk",
+  "sha256": "022d413e617b5b2bf84a5990d6a2e4baedab3fe9f2d2a09d1c314a0ddd12cb1a"
 }
